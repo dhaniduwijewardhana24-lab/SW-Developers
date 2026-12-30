@@ -1,0 +1,6 @@
+{
+  "name": "SW Developers — Architectural Roofing Division",
+  "description": "Luxury UK roofing studio featuring an interactive 3D house & neighbourhood visualiser, home photo roof analysis, project cost calculator, and drone survey booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
